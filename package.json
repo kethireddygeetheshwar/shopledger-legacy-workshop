@@ -1,11 +1,11 @@
 {
   "name": "shopledger",
   "version": "0.8.4",
-  "description": "Internal wholesale & retail billing, inventory, and khata ledger for Corner Shop",
+  "description": "ShopLedger Guard: reliable inventory, khata credit, and GST operations for small retailers",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "author": "Rohit <rohit@shopledger.invalid>",
   "license": "ISC",
